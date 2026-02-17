@@ -1,0 +1,17 @@
+{
+  "name": "zork1-claude",
+  "version": "1.0.0",
+  "description": "Zork I with Claude AI co-player",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jszm": "github:DLehenbauer/jszm",
+    "ws": "^8.18.0"
+  }
+}

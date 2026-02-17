@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zork I + Claude</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Status bar -->
+    <div id="status-bar">
+      <span id="status-location">West of House</span>
+      <span id="status-score">Score: 0 &nbsp; Moves: 0</span>
+      <span id="connection-status">connecting...</span>
+    </div>
+
+    <!-- Main panels -->
+    <div id="panels">
+      <!-- Game terminal -->
+      <div id="game-panel">
+        <div class="panel-header">Game Terminal</div>
+        <div id="game-output"></div>
+        <div id="game-input-area">
+          <span id="game-prompt">&gt;</span>
+          <input type="text" id="game-input" placeholder="Enter command..." autocomplete="off" spellcheck="false">
+        </div>
+      </div>
+
+      <!-- Claude chat -->
+      <div id="chat-panel">
+        <div class="panel-header">Claude Co-Player</div>
+        <div id="chat-messages"></div>
+        <div id="chat-input-area">
+          <input type="text" id="chat-input" placeholder="Ask Claude for help...">
+          <button id="chat-send">Send</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mode bar -->
+    <div id="mode-bar">
+      <label>Mode:</label>
+      <button class="mode-btn" data-mode="advisory">Advisory</button>
+      <button class="mode-btn active" data-mode="coop">Co-op</button>
+      <button class="mode-btn" data-mode="autonomous">Autonomous</button>
+      <div id="auto-controls">
+        <button id="auto-pause">Pause</button>
+        <button id="auto-resume">Resume</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

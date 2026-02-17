@@ -1,0 +1,6 @@
+node_modules/
+play/saves/
+play/game-state.json
+play/game-log.ansi
+play/scratchpad.md
+.env

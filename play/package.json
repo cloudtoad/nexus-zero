@@ -1,0 +1,8 @@
+{
+  "name": "nexus-zero",
+  "version": "1.0.0",
+  "description": "Nexus Zero game engine",
+  "dependencies": {
+    "jszm": "github:DLehenbauer/jszm"
+  }
+}
